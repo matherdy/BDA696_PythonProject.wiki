@@ -42,5 +42,9 @@ Accuracy: 0.6212
 
 ***
 
+## Evaluation
+
+I was surprised that logistic regression performed better than random forest.  This could be do to me only using the ten most predictive features.  Im happy with around 60% accuracy that these models achieved since I would make most likely make money in the long term if I used these predictions on future games based on the test performance. In order to make these predictions better I could have spent more time on feature engineering to be able to come up with some better predictors.  
+
 
 
