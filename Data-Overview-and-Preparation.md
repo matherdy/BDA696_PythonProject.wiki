@@ -1,2 +1,2 @@
 # Baseball Tables
-The Baseball.sql data we got from dafrenchyman has many tables that hold information on both the pitching and batting stats of all the baseball teams in the MLB.
+The Baseball.sql data we got from dafrenchyman has many tables that hold information on both the pitching and batting stats of all the baseball teams in the MLB.  The main tables that I used were pitcher_counts, pitcher_stats, game, boxscore, pregame_odds, battersInGame, and batter_counts.  The pitcher_counts table has information on what each pitcher did in every game for all the seasons.  From this table I only looked at the starting pitcher since they are the mostly likely to play the majority of each game so they are the most important. 
